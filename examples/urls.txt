@@ -1,0 +1,13 @@
+# Example URL list for Tiny WAF Checker.
+# One URL per line. Lines starting with '#' and blank lines are ignored.
+# Protocol is optional — https:// is added automatically when missing.
+#
+# IMPORTANT: only test systems you own or are explicitly authorized to test.
+# The entries below are well-known public endpoints used as benign smoke-test
+# targets for the tool itself.
+
+example.com
+httpbin.org
+
+# Uncomment to see a WAF-positive result (Cloudflare edge):
+# www.cloudflare.com
